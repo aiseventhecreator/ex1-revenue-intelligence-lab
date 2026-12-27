@@ -10,7 +10,7 @@ A long prospect list is not a qualified pipeline. Sales teams need to distinguis
 
 ## Try it locally
 
-Download or clone this repository and open `index.html` in a modern browser. Nothing to install and no API key required. All 12 sample accounts, notes, scores and role references are fictional.
+**[Launch the live lab](https://aiseventhecreator.github.io/ex1-revenue-intelligence-lab/)** or download or clone this repository and open `index.html` in a modern browser. Nothing to install and no API key required. All 12 sample accounts, notes, scores and role references are fictional.
 
 - Filter the queue by sector, status or search. Select an account to inspect four separate evidence components, potential versus supported score, blocking findings and discovery questions.
 - Notice A07: it scores 100 but has a simulated restriction. It stays on Hold. A06 scores 70 but core fit is merely a hypothesis, so it remains Research first.
@@ -49,7 +49,7 @@ flowchart LR
 
 ## Verification
 
-Run `node --test tests/engine.test.cjs` with a current Node.js installation. All 14 tests passed in the development workspace. One test covers all 256 combinations of four evidence states across the four criteria at bounded example levels. Other tests cover exact arithmetic, invalid evidence, duplicate IDs, priority constraints, restrictions, review gating, removal and export isolation. This is not independent or complete browser certification.
+Run `node --test tests/engine.test.cjs` with a current Node.js installation. All 14 tests passed in the development workspace. One test covers all 256 combinations of four evidence states across the four criteria at bounded example levels. Other tests cover exact arithmetic, invalid evidence, duplicate IDs, priority constraints, restrictions, review gating, removal and export isolation. Live Chrome functional checks confirmed the 12/4/5/3 counts, status and combined segment filters, empty search, hard hold and unconfirmed fit, explicit review of two accounts, download event and removal disabling export. The export file contents were not independently inspected. This is not independent or complete mobile or cross-browser certification.
 
 ## Scope and limitations
 
